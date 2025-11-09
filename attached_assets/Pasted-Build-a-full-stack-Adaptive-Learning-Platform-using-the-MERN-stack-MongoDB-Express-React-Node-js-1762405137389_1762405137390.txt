@@ -1,0 +1,67 @@
+Build a full-stack Adaptive Learning Platform using the MERN stack (MongoDB, Express, React, Node.js) that helps students learn dynamically based on their performance.
+
+🧠 Core Features:
+
+User Authentication – Student and teacher login/signup using JWT and bcrypt.
+
+Personalized Learning Dashboard – After login, show students their progress, recommended topics, and quiz history.
+
+Quiz System – Teachers can create quizzes; students can take quizzes and get instant results.
+
+Performance Prediction AI – Use TensorFlow.js (client-side) or Python (Flask API) to predict student performance based on previous quiz results, accuracy, and time taken.
+
+Recommendation Engine – After prediction, recommend next-level topics or easier questions depending on predicted score.
+
+Analytics Dashboard – Interactive charts using Chart.js or Recharts showing learning curves, average scores, and predicted trends.
+
+Responsive UI – Use React + Tailwind CSS for a clean, modern design.
+
+Database Design:
+
+users (name, email, password, role, progress)
+
+quizzes (title, questions, difficulty, createdBy)
+
+results (userId, quizId, score, accuracy, timeTaken, aiPrediction)
+
+⚙️ AI Model Logic:
+
+Input: past quiz scores, accuracy, time taken
+
+Output: predicted performance score (0–100)
+
+Train or simulate using dummy data, or integrate a lightweight regression model.
+
+🎯 Extra Features (optional):
+
+Leaderboard for top students
+
+Teacher dashboard with insights
+
+Chatbot assistant for learning support
+
+🔧 Tech Stack Summary:
+
+Frontend: React + Tailwind CSS
+
+Backend: Node.js + Express
+
+Database: MongoDB
+
+AI: TensorFlow.js or Python Flask API
+
+Visualization: Recharts / Chart.js
+
+🧩 Instructions for Replit AI:
+
+Generate folder structure for client (React app) and server (Node.js API).
+
+Setup MongoDB connection using Mongoose.
+
+Create routes for auth, quizzes, results, and AI prediction.
+
+Implement basic AI model for performance prediction.
+
+Provide sample seed data for testing.
+
+Deployable version (Replit-hosted or via Replit’s deployment feature).
